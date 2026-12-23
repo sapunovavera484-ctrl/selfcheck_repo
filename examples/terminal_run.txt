@@ -1,0 +1,8 @@
+$ python -m selfcheck.cli run --file data/fragments/01_ml_basics.txt --provider offline --n 5
+01_ml_basics-1: запрошено 5, получено 5, попыток 1, ок
+Заданий: 5; конспектов: 1; результат: examples/offline_01/result.md
+
+$ python -m selfcheck.cli check --result examples/offline_01/result.json --answers 1,2,1,1,2
+
+Результат: 2 из 5 (40.0 %)
+Темы для повторения: Основы машинного обучения

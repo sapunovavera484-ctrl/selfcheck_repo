@@ -1,0 +1,25 @@
+{
+  "gemini": {
+    "context": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "integration": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "multimodal": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+provider,model,fragment,repeat,requested,received,attempts,first_try_valid,ok,latency_first_s,latency_total_s,input_tokens,output_tokens,errors
+yandex,aliceai-llm,01_ml_basics-1,1,10,10,1,1,1,38.7479784488678,38.748,432,1265,
+yandex,aliceai-llm,01_ml_basics-1,2,10,10,1,1,1,61.23920941352844,61.239,432,1354,
+yandex,aliceai-llm,01_ml_basics-1,3,10,10,1,1,1,61.19489789009094,61.195,432,1300,
+yandex,aliceai-llm,02_supervised-1,1,10,10,1,1,1,54.14906430244446,54.149,414,1442,
+yandex,aliceai-llm,02_supervised-1,2,10,10,1,1,1,50.49274563789368,50.493,414,1450,
+yandex,aliceai-llm,02_supervised-1,3,10,10,1,1,1,63.88376593589783,63.884,414,1401,
+yandex,aliceai-llm,03_metrics-1,1,10,10,1,1,1,82.22389841079712,82.224,446,1460,
+yandex,aliceai-llm,03_metrics-1,2,10,10,1,1,1,69.89246129989624,69.892,446,1436,
+yandex,aliceai-llm,03_metrics-1,3,10,10,1,1,1,72.13955545425415,72.14,446,1503,
+yandex,aliceai-llm,04_overfitting-1,1,10,10,1,1,1,37.026793241500854,37.027,469,1536,
+yandex,aliceai-llm,04_overfitting-1,2,10,10,1,1,1,66.0035994052887,66.004,469,1519,
+yandex,aliceai-llm,04_overfitting-1,3,10,10,1,1,1,75.26993727684021,75.27,469,1559,
+yandex,aliceai-llm,05_llm_prompts-1,1,10,10,1,1,1,79.31234645843506,79.312,461,1491,
+yandex,aliceai-llm,05_llm_prompts-1,2,10,10,1,1,1,73.6962742805481,73.696,461,1437,
+yandex,aliceai-llm,05_llm_prompts-1,3,10,10,1,1,1,83.01490902900696,83.015,461,1447,
+gemini,gemini-3.1-pro-preview,01_ml_basics-1,1,10,10,2,0,1,24.479356050491333,46.722,1012,3165,валидация: ответ не является корректным JSON: Unterminated string starting at
+gemini,gemini-3.1-pro-preview,01_ml_basics-1,2,10,10,3,0,1,23.578052759170532,68.406,1518,3829,валидация: ответ не является корректным JSON: Unterminated string starting at | валидация: ответ не является корректным JSON: Expecting property name enclosed in double quotes
+gemini,gemini-3.1-pro-preview,01_ml_basics-1,3,10,10,1,1,1,24.904861450195312,24.905,506,1782,
+gemini,gemini-3.1-pro-preview,02_supervised-1,1,10,10,2,0,1,24.27731990814209,46.266,990,2000,валидация: ответ не является корректным JSON: Unterminated string starting at
+gemini,gemini-3.1-pro-preview,02_supervised-1,2,10,10,1,1,1,21.046716451644897,21.047,495,1617,
+gemini,gemini-3.1-pro-preview,02_supervised-1,3,10,10,1,1,1,21.06128168106079,21.061,495,1711,
+gemini,gemini-3.1-pro-preview,03_metrics-1,1,10,10,2,0,1,24.02886986732483,43.977,1056,2480,валидация: ответ не является корректным JSON: Unterminated string starting at
+gemini,gemini-3.1-pro-preview,03_metrics-1,2,10,10,2,0,1,23.428775787353516,43.959,1056,2650,валидация: ответ не является корректным JSON: Expecting property name enclosed in double quotes
+gemini,gemini-3.1-pro-preview,03_metrics-1,3,10,10,2,0,1,22.068254709243774,42.56,1056,2831,валидация: ответ не является корректным JSON: Unterminated string starting at
+gemini,gemini-3.1-pro-preview,04_overfitting-1,1,10,0,3,0,0,22.168264865875244,66.69,1665,2195,валидация: ответ не является корректным JSON: Unterminated string starting at | валидация: ответ не является корректным JSON: Unterminated string starting at | валидация: ответ не является корректным JSON: Unterminated string starting at
+gemini,gemini-3.1-pro-preview,04_overfitting-1,2,10,0,3,0,0,22.087698698043823,22.088,555,1707,валидация: ответ не является корректным JSON: Unterminated string starting at | API: HTTP 402 | API: HTTP 402
+gemini,gemini-3.1-pro-preview,04_overfitting-1,3,10,0,3,0,0,,0.0,0,0,API: HTTP 402 | API: HTTP 402 | API: HTTP 402
+gemini,gemini-3.1-pro-preview,05_llm_prompts-1,1,10,0,3,0,0,,0.0,0,0,API: HTTP 402 | API: HTTP 402 | API: HTTP 402
+gemini,gemini-3.1-pro-preview,05_llm_prompts-1,2,10,0,3,0,0,,0.0,0,0,API: HTTP 402 | API: HTTP 402 | API: HTTP 402
+gemini,gemini-3.1-pro-preview,05_llm_prompts-1,3,10,0,3,0,0,,0.0,0,0,API: HTTP 402 | API: HTTP 402 | API: HTTP 402

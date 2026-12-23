@@ -1,0 +1,31 @@
+{
+  "n": 10,
+  "repeats": 3,
+  "mode": "json",
+  "max_retries": 2,
+  "fragments": [
+    "01_ml_basics-1",
+    "02_supervised-1",
+    "03_metrics-1",
+    "04_overfitting-1",
+    "05_llm_prompts-1"
+  ],
+  "models": {
+    "yandex": {
+      "model": "aliceai-llm",
+      "params": {
+        "temperature": 0.2,
+        "maxTokens": 4096
+      }
+    },
+    "gemini": {
+      "model": "gemini-3.1-pro-preview",
+      "params": {
+        "temperature": 0.2,
+        "maxOutputTokens": 8192
+      },
+      "base_url": "https://api.proxyapi.ru",
+      "via_proxy": true
+    }
+  }
+}
